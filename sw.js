@@ -1,8 +1,8 @@
 // Network first, so updates show up right away; the cache is only a fallback for offline use.
-const CACHE = 'drum-tuner-v1';
+const CACHE = 'drum-tuner-v2';
 const FILES = [
   './', './index.html', './styles.css', './app.js', './detector.js', './tunings.js',
-  './worklet.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png',
+  './worklet.js', './manifest.webmanifest', './icon-192-v2.png', './icon-512-v2.png', './apple-touch-icon-v2.png',
   './fonts/archivo-latin.woff2',
 ];
 

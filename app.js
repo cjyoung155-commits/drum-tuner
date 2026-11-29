@@ -343,7 +343,7 @@ function kitView() {
 }
 
 function lugPos(i, n, r) {
-  const a = Math.PI / 2 + (i * 2 * Math.PI) / n; // lug 1 at the bottom, then clockwise
+  const a = -Math.PI / 2 + (i * 2 * Math.PI) / n; // lug 1 at the top, then clockwise
   return [150 + r * Math.cos(a), 150 + r * Math.sin(a)];
 }
 
@@ -513,8 +513,8 @@ function drumView() {
     </label>` : '';
 
   const caption = drum.type === 'kick'
-    ? 'Lug 1 is at the bottom. Numbers go clockwise as you face the head.'
-    : 'Lug 1 is the one nearest you. Numbers go clockwise.';
+    ? 'Lug 1 is the one at the top. Numbers go clockwise as you face the head.'
+    : 'Lug 1 is the one farthest from you. Numbers go clockwise.';
 
   return `
     <header class="drum-head">
