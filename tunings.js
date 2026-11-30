@@ -29,9 +29,9 @@ export const RELATIONS = {
     text: 'Tune the bottom head well above the top, about six notes up. The ring is shorter and punchier, with a clear pitch drop.',
   },
   lower: {
-    label: 'Bottom lower than top',
+    label: 'Bottom a little lower',
     mult: [1.85, 1.5],
-    text: 'Tune the bottom head below the top. The pitch rises a little after each hit. Most players avoid this, but it can add low growl to a floor tom.',
+    text: 'Tune the bottom head a little below the top, about three or four notes down. The ring is shorter and the note bends a bit, which gives a big, punchy thud. It\u2019s a common choice for metal.',
   },
 };
 
@@ -52,6 +52,14 @@ export const STYLES = {
     toms: { 8: 196.0, 10: 146.83, 12: 110.0, 14: 82.41 },
     relation: 'high',
     snare: 'F3',
+    kick: { note: 38.89, frontRatio: 1.5 },
+  },
+  metal: {
+    name: 'Metal',
+    blurb: 'Low, punchy toms with a short ring, a high cracking snare, and a deep kick.',
+    toms: { 8: 196.0, 10: 146.83, 12: 110.0, 14: 82.41 },
+    relation: 'lower',
+    snare: 'A3',
     kick: { note: 38.89, frontRatio: 1.5 },
   },
   allround: {
@@ -123,6 +131,9 @@ export function headAdvice(drum, styleKey, relation) {
     return 'The snare side sits about a fifth above the top head, which keeps the wires crisp. Keep it at or under about 400 Hz so the snares don’t choke.';
   }
   if (drum.type === 'kick') {
+    if (styleKey === 'metal') {
+      return 'Keep the back head low for a deep thud. If your pedals feel mushy on fast double bass, tighten it a little for more rebound. Set the front head about a fifth higher. Leave your foam in when you play, since it cuts the boom and brings out the beater click. Pop it out only for the drum note check.';
+    }
     return STYLES[styleKey].kick.frontRatio > 1.3
       ? 'Keep the back head fairly loose for punch and good pedal feel. Set the front head about a fifth higher. Your port hole lets air out, so the front head adds less boom and doesn’t need to be tight.'
       : 'Keep the back head loose to medium and set the front head just a little higher for a round, open tone. With the port hole, don’t crank the front head.';
