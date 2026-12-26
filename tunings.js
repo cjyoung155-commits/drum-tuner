@@ -28,6 +28,11 @@ export const RELATIONS = {
     mult: [1.4, 2.0],
     text: 'Tune the bottom head well above the top, about six notes up. The ring is shorter and punchier, with a clear pitch drop.',
   },
+  muchLower: {
+    label: 'Bottom well below top',
+    mult: [2.0, 1.4],
+    text: 'Tune the bottom head well below the top, about six notes down. The ring is short and the note bends noticeably, which gives a deep, punchy thud. If the bottom head wrinkles or sounds papery, it\u2019s too loose, so bring it up a little.',
+  },
   lower: {
     label: 'Bottom a little lower',
     mult: [1.85, 1.5],
@@ -56,9 +61,9 @@ export const STYLES = {
   },
   metal: {
     name: 'Metal',
-    blurb: 'Low, punchy toms with a short ring, a high cracking snare, and a deep kick.',
-    toms: { 8: 196.0, 10: 146.83, 12: 110.0, 14: 82.41 },
-    relation: 'lower',
+    blurb: 'Deep, punchy toms with a short ring, a high cracking snare, and a deep kick.',
+    toms: { 8: 174.61, 10: 130.81, 12: 98.0, 14: 73.42 },
+    relation: 'muchLower',
     snare: 'A3',
     kick: { note: 38.89, frontRatio: 1.5 },
   },
